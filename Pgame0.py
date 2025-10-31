@@ -125,15 +125,15 @@ player_frame_speed = 0.15      # Controls how fast the running animation changes
 # 10. LOAD PLAYER IMAGES
 # ============================================================
 # Idle = standing still
-player_idle = true
+
 player_idle = pygame.image.load("img/player/idle.png").convert_alpha()
+
+
 # Run = list of 3 images (frames)
-
-def player_run:
 player_run = [pygame.image.load(f"img/player/run{i}.png").convert_alpha() for i in range(1,4)]
-player_run = false
 
-def player_jump:
+
+
 # Jump = image used while in the air
 player_jump = pygame.image.load("img/player/jump.png").convert_alpha()
 # Start with the idle image
